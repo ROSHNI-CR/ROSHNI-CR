@@ -23,32 +23,52 @@ Building Full-Stack Applications • Real-Time Systems • Machine Learning Solu
 🌱 Currently focusing on DSA, backend development and placement preparation
 
 ---
-
 ## 🛠 Tech Stack
 
 ### Languages
 
-`Python` `Java` `C` `R` `JavaScript`
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript"/>
+</p>
+
+R
+
+---
 
 ### Frontend
 
-`HTML` `CSS` `React.js`
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react"/>
+</p>
+
+---
 
 ### Backend
 
-`Node.js` `Express.js` `FastAPI`
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+</p>
+
+FastAPI
+
+---
 
 ### Database
 
-`MongoDB`
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb"/>
+</p>
 
-### Data Science
-
-`Machine Learning` `ARIMA` `Prophet`
+---
 
 ### Tools
 
-`Git` `Linux` `Socket.io` `Shiny`
+<p>
+<img src="https://skillicons.dev/icons?i=git,linux"/>
+</p>
+
+Socket.io • Shiny
+
 
 ---
 
