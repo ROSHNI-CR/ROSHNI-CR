@@ -1,16 +1,91 @@
-## Hi there 👋
+<h1 align="center">Hi 👋 I'm Roshni Khanam</h1>
 
-<!--
-**ROSHNI-CR/ROSHNI-CR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Final Year Computer Science Engineering (Data Science) Student
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building Full-Stack Applications • Real-Time Systems • Machine Learning Solutions
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ✨ About Me
+
+🎓 Final Year B.Tech CSE (Data Science)
+
+💻 Developing full-stack applications and intelligent software systems
+
+⚡ Interested in Web Development, Machine Learning and scalable applications
+
+🧠 Exploring real-world problem solving through practical projects
+
+🌱 Currently focusing on DSA, backend development and placement preparation
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+`Python` `Java` `C` `R` `JavaScript`
+
+### Frontend
+
+`HTML` `CSS` `React.js`
+
+### Backend
+
+`Node.js` `Express.js` `FastAPI`
+
+### Database
+
+`MongoDB`
+
+### Data Science
+
+`Machine Learning` `ARIMA` `Prophet`
+
+### Tools
+
+`Git` `Linux` `Socket.io` `Shiny`
+
+---
+
+## 🚀 Featured Projects
+
+### 🎓 CampusCollab
+
+Real-time student collaboration platform with secure authentication, live messaging and persistent chat.
+
+### 🧠 Adaptive Learning System
+
+Personalized learning platform with intelligent recommendation and learner performance evaluation.
+
+### 📈 StockMarket Dashboard
+
+Interactive dashboard for stock analysis, forecasting and investment evaluation.
+
+---
+
+## 📊 What I'm Working On
+
+✔ Improving Data Structures & Algorithms
+✔ Strengthening Full-Stack Development
+✔ Building placement-ready projects
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn
+[Roshni Khanam](https://www.linkedin.com/in/roshni-khanam/)
+
+GitHub
+[ROSHNI-CR](https://github.com/ROSHNI-CR)
+
+---
+
+<p align="center">
+⭐ Thanks for visiting my profile ⭐
+</p>
